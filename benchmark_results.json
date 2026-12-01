@@ -1,0 +1,398 @@
+[
+  {
+    "backend": "pytorch_cpu",
+    "variant": "float32",
+    "repo_id": "ai-sage/GigaAM-v4",
+    "audio_sec": 6.08,
+    "load_sec": 1.1524668339407071,
+    "fc_mean_ms": 1056.1907773371786,
+    "fc_min_ms": 876.7357909819111,
+    "fc_rtf": 0.17371558837782541,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 428.0803575275991,
+        "p50_chunk_ms": 379.3782079592347,
+        "p95_chunk_ms": 705.0354415317996,
+        "stream_rtf": 2.745915392050959
+      },
+      "320": {
+        "mean_chunk_ms": 304.51010616185766,
+        "p50_chunk_ms": 321.4666244457476,
+        "p95_chunk_ms": 329.351091675926,
+        "stream_rtf": 1.0016798245487735
+      },
+      "640": {
+        "mean_chunk_ms": 548.610294142484,
+        "p50_chunk_ms": 464.68604099936783,
+        "p95_chunk_ms": 1424.931141617708,
+        "stream_rtf": 0.9925526498830693
+      }
+    },
+    "mps_driver_mb": 0.0,
+    "rss_peak_mb": 1815.625,
+    "sample_e2e": "The Crossland acquisition gave Washington Mutual a tow-hold entry into Oregon via Portland."
+  },
+  {
+    "backend": "pytorch_mps",
+    "variant": "float32",
+    "repo_id": "ai-sage/GigaAM-v4",
+    "audio_sec": 6.08,
+    "load_sec": 1.6217070000711828,
+    "fc_mean_ms": 563.6110693449154,
+    "fc_min_ms": 448.8095419947058,
+    "fc_rtf": 0.09269918903699267,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 54.47485861686878,
+        "p50_chunk_ms": 53.685958962887526,
+        "p95_chunk_ms": 76.12775785382836,
+        "stream_rtf": 0.34943177077430093
+      },
+      "320": {
+        "mean_chunk_ms": 52.31495697128897,
+        "p50_chunk_ms": 52.8107505524531,
+        "p95_chunk_ms": 69.05778573127463,
+        "stream_rtf": 0.17209061584971527
+      },
+      "640": {
+        "mean_chunk_ms": 95.08155816883752,
+        "p50_chunk_ms": 82.27779192384332,
+        "p95_chunk_ms": 180.31280019786203,
+        "stream_rtf": 0.1720239560854041
+      }
+    },
+    "mps_driver_mb": 1278.140625,
+    "rss_peak_mb": 1722.015625,
+    "sample_e2e": "The Crossland acquisition gave Washington Mutual a tow-hold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "float32",
+    "repo_id": "ai-sage/GigaAM-v4",
+    "audio_sec": 6.08,
+    "load_sec": 0.12916895805392414,
+    "fc_mean_ms": 33.1833753346776,
+    "fc_min_ms": 32.95358398463577,
+    "fc_rtf": 0.005457791995835131,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 16.806628949080523,
+        "p50_chunk_ms": 17.21575006376952,
+        "p95_chunk_ms": 19.584217015653845,
+        "stream_rtf": 0.10781042808064324
+      },
+      "320": {
+        "mean_chunk_ms": 16.94887567621966,
+        "p50_chunk_ms": 17.961103993002325,
+        "p95_chunk_ms": 19.734016619622707,
+        "stream_rtf": 0.05575533854298237
+      },
+      "640": {
+        "mean_chunk_ms": 17.771199571363855,
+        "p50_chunk_ms": 19.04837496113032,
+        "p95_chunk_ms": 22.184425429441035,
+        "stream_rtf": 0.032152871439425405
+      }
+    },
+    "mlx_peak_mb": 1028.6331796646118,
+    "rss_peak_mb": 1077.34375,
+    "sample_e2e": "The Crossland acquisition gave Washington Mutual a tow-hold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "float16",
+    "repo_id": "ai-sage/GigaAM-v4",
+    "audio_sec": 6.08,
+    "load_sec": 0.10249700001440942,
+    "fc_mean_ms": 32.95380563940853,
+    "fc_min_ms": 32.49754197895527,
+    "fc_rtf": 0.0054200338222711395,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 14.972962259959717,
+        "p50_chunk_ms": 14.165750006213784,
+        "p95_chunk_ms": 20.52127537317574,
+        "stream_rtf": 0.09604806967999728
+      },
+      "320": {
+        "mean_chunk_ms": 36.67419583459074,
+        "p50_chunk_ms": 32.93722902890295,
+        "p95_chunk_ms": 76.88897500629535,
+        "stream_rtf": 0.12064112521776431
+      },
+      "640": {
+        "mean_chunk_ms": 27.52425374858307,
+        "p50_chunk_ms": 29.581124894320965,
+        "p95_chunk_ms": 36.06984154321253,
+        "stream_rtf": 0.04979897203794967
+      }
+    },
+    "mlx_peak_mb": 538.2017450332642,
+    "rss_peak_mb": 1076.078125,
+    "sample_e2e": "The Crossland acquisition gave Washington Mutual a tow-hold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "bfloat16",
+    "repo_id": "ai-sage/GigaAM-v4",
+    "audio_sec": 6.08,
+    "load_sec": 0.25242737506050617,
+    "fc_mean_ms": 34.21309698993961,
+    "fc_min_ms": 32.63033297844231,
+    "fc_rtf": 0.005627154110187435,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 12.43710712207338,
+        "p50_chunk_ms": 12.68174999859184,
+        "p95_chunk_ms": 15.035982965491712,
+        "stream_rtf": 0.07978262746244007
+      },
+      "320": {
+        "mean_chunk_ms": 12.954202748369426,
+        "p50_chunk_ms": 13.426458463072777,
+        "p95_chunk_ms": 16.230110148899257,
+        "stream_rtf": 0.0426147363453454
+      },
+      "640": {
+        "mean_chunk_ms": 14.509262742869781,
+        "p50_chunk_ms": 15.944750048220158,
+        "p95_chunk_ms": 17.582983593456444,
+        "stream_rtf": 0.026251343207836165
+      }
+    },
+    "mlx_peak_mb": 537.7643671035767,
+    "rss_peak_mb": 1075.96875,
+    "sample_e2e": "The Crossland acquisition gave Washington Mutual a tow-hold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "q8",
+    "repo_id": "ai-sage/GigaAM-v4",
+    "audio_sec": 6.08,
+    "load_sec": 0.12262137501966208,
+    "fc_mean_ms": 29.584597058904667,
+    "fc_min_ms": 28.401375049725175,
+    "fc_rtf": 0.004865887674161951,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 11.732106520913732,
+        "p50_chunk_ms": 11.805207934230566,
+        "p95_chunk_ms": 14.301725244149566,
+        "stream_rtf": 0.07525978388066665
+      },
+      "320": {
+        "mean_chunk_ms": 11.95170067755195,
+        "p50_chunk_ms": 12.701541534624994,
+        "p95_chunk_ms": 14.558541355654596,
+        "stream_rtf": 0.03931664835826061
+      },
+      "640": {
+        "mean_chunk_ms": 13.311393915280474,
+        "p50_chunk_ms": 14.712958014570177,
+        "p95_chunk_ms": 17.18471641652286,
+        "stream_rtf": 0.02408400954696015
+      }
+    },
+    "mlx_peak_mb": 809.004506111145,
+    "rss_peak_mb": 1077.234375,
+    "sample_e2e": "The Crossland acquisition gave Washington Mutual a tow-hold entry into Oregon via Portland."
+  },
+  {
+    "backend": "pytorch_cpu",
+    "variant": "float32",
+    "repo_id": "ai-sage/GigaAM-Multilingual-v2",
+    "audio_sec": 6.08,
+    "load_sec": 1.374580584000796,
+    "fc_mean_ms": 1602.8738473153983,
+    "fc_min_ms": 1590.287542087026,
+    "fc_rtf": 0.2636305669926642,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 3205.474399963521,
+        "p50_chunk_ms": 2556.623167009093,
+        "p95_chunk_ms": 7747.838666802264,
+        "stream_rtf": 20.56143795229569
+      },
+      "320": {
+        "mean_chunk_ms": 1694.3636277399492,
+        "p50_chunk_ms": 1565.8543335157447,
+        "p95_chunk_ms": 2358.6582547461144,
+        "stream_rtf": 5.5735672720434275
+      },
+      "640": {
+        "mean_chunk_ms": 1914.6491919333737,
+        "p50_chunk_ms": 1455.3044590866193,
+        "p95_chunk_ms": 5107.599766412749,
+        "stream_rtf": 3.4640047971997614
+      }
+    },
+    "mps_driver_mb": 0.0,
+    "rss_peak_mb": 4907.78125,
+    "sample_e2e": "The crossland acquisition gave Washington Mutual a toehold entry into Oregon via Portland."
+  },
+  {
+    "backend": "pytorch_mps",
+    "variant": "float32",
+    "repo_id": "ai-sage/GigaAM-Multilingual-v2",
+    "audio_sec": 6.08,
+    "load_sec": 0.9562102500349283,
+    "fc_mean_ms": 314.1422220117723,
+    "fc_min_ms": 289.84674997627735,
+    "fc_rtf": 0.05166812862035728,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 103.68785361210124,
+        "p50_chunk_ms": 75.76924993190914,
+        "p95_chunk_ms": 226.92353280726815,
+        "stream_rtf": 0.6651087240147477
+      },
+      "320": {
+        "mean_chunk_ms": 86.52339026060265,
+        "p50_chunk_ms": 85.73910396080464,
+        "p95_chunk_ms": 121.87912320368916,
+        "stream_rtf": 0.2846194353064914
+      },
+      "640": {
+        "mean_chunk_ms": 88.93714641630085,
+        "p50_chunk_ms": 92.4357499461621,
+        "p95_chunk_ms": 128.22562481742352,
+        "stream_rtf": 0.16090714999703332
+      }
+    },
+    "mps_driver_mb": 3149.09375,
+    "rss_peak_mb": 4776.421875,
+    "sample_e2e": "The crossland acquisition gave Washington Mutual a toehold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "float32",
+    "repo_id": "ai-sage/GigaAM-Multilingual-v2",
+    "audio_sec": 6.08,
+    "load_sec": 0.33460779197048396,
+    "fc_mean_ms": 74.89700002285342,
+    "fc_min_ms": 71.72958296723664,
+    "fc_rtf": 0.012318585530074574,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 35.57225247908734,
+        "p50_chunk_ms": 36.34995804168284,
+        "p95_chunk_ms": 40.41701601818204,
+        "stream_rtf": 0.22818367824105448
+      },
+      "320": {
+        "mean_chunk_ms": 36.00122703743788,
+        "p50_chunk_ms": 37.72002045297995,
+        "p95_chunk_ms": 41.67926081572659,
+        "stream_rtf": 0.11842759045784508
+      },
+      "640": {
+        "mean_chunk_ms": 36.80140903628798,
+        "p50_chunk_ms": 40.66975007299334,
+        "p95_chunk_ms": 44.81484219431877,
+        "stream_rtf": 0.06658249046922081
+      }
+    },
+    "mlx_peak_mb": 3207.005488395691,
+    "rss_peak_mb": 3161.921875,
+    "sample_e2e": "The crossland acquisition gave Washington Mutual a toehold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "float16",
+    "repo_id": "ai-sage/GigaAM-Multilingual-v2",
+    "audio_sec": 6.08,
+    "load_sec": 2.487054375000298,
+    "fc_mean_ms": 70.49222201264153,
+    "fc_min_ms": 69.32350003626198,
+    "fc_rtf": 0.011594115462605515,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 21.72679951788587,
+        "p50_chunk_ms": 22.394665982574224,
+        "p95_chunk_ms": 24.89172494970262,
+        "stream_rtf": 0.13937012742022298
+      },
+      "320": {
+        "mean_chunk_ms": 22.988802834879607,
+        "p50_chunk_ms": 24.054020934272557,
+        "p95_chunk_ms": 27.630044071702287,
+        "stream_rtf": 0.07562301721088914
+      },
+      "640": {
+        "mean_chunk_ms": 25.515234905690182,
+        "p50_chunk_ms": 28.347084065899253,
+        "p95_chunk_ms": 31.127191800624132,
+        "stream_rtf": 0.04616378613271783
+      }
+    },
+    "mlx_peak_mb": 1648.0670442581177,
+    "rss_peak_mb": 3161.625,
+    "sample_e2e": "The crossland acquisition gave Washington Mutual a toehold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "bfloat16",
+    "repo_id": "ai-sage/GigaAM-Multilingual-v2",
+    "audio_sec": 6.08,
+    "load_sec": 0.29028133302927017,
+    "fc_mean_ms": 77.6435136795044,
+    "fc_min_ms": 72.7140000090003,
+    "fc_rtf": 0.012770314749918486,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 23.05596361720823,
+        "p50_chunk_ms": 23.879999993368983,
+        "p95_chunk_ms": 28.064416837878504,
+        "stream_rtf": 0.14789721995807587
+      },
+      "320": {
+        "mean_chunk_ms": 24.652584661574412,
+        "p50_chunk_ms": 25.740770564880222,
+        "p95_chunk_ms": 29.667816340224817,
+        "stream_rtf": 0.08109706233019671
+      },
+      "640": {
+        "mean_chunk_ms": 25.69812618083123,
+        "p50_chunk_ms": 28.170791920274496,
+        "p95_chunk_ms": 31.384342000819743,
+        "stream_rtf": 0.046494474123679345
+      }
+    },
+    "mlx_peak_mb": 1648.0665559768677,
+    "rss_peak_mb": 3162.9375,
+    "sample_e2e": "The crossland acquisition gave Washington Mutual a toehold entry into Oregon via Portland."
+  },
+  {
+    "backend": "mlx",
+    "variant": "q8",
+    "repo_id": "ai-sage/GigaAM-Multilingual-v2",
+    "audio_sec": 6.08,
+    "load_sec": 0.297953833010979,
+    "fc_mean_ms": 64.28470835089684,
+    "fc_min_ms": 62.306958017870784,
+    "fc_rtf": 0.01057314282087119,
+    "streaming": {
+      "160": {
+        "mean_chunk_ms": 17.980557677344,
+        "p50_chunk_ms": 18.278167000971735,
+        "p95_chunk_ms": 21.26013273373246,
+        "stream_rtf": 0.11533993739137435
+      },
+      "320": {
+        "mean_chunk_ms": 19.69443826043668,
+        "p50_chunk_ms": 20.753374963533133,
+        "p95_chunk_ms": 23.578438110416755,
+        "stream_rtf": 0.06478640811620974
+      },
+      "640": {
+        "mean_chunk_ms": 20.4766641131066,
+        "p50_chunk_ms": 22.17437489889562,
+        "p95_chunk_ms": 24.898699996992946,
+        "stream_rtf": 0.03704766080645321
+      }
+    },
+    "mlx_peak_mb": 2408.093385696411,
+    "rss_peak_mb": 3163.90625,
+    "sample_e2e": "The crossland acquisition gave Washington Mutual a toehold entry into Oregon via Portland."
+  }
+]
